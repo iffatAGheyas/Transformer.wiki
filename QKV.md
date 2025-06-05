@@ -4,6 +4,10 @@
 ![image](https://github.com/user-attachments/assets/f6c38331-9985-415c-a852-4a204c804487)
 ![image](https://github.com/user-attachments/assets/136fe488-0497-4b23-8199-169e42228f9d)
 [Why Does the Weight Matrix Have 2 Columns?](WeightMatrix)
+![image](https://github.com/user-attachments/assets/0948a603-224d-4726-b908-8e2dcb4dcb04)
+![image](https://github.com/user-attachments/assets/f0420335-d9eb-4723-a32b-c014882c559e)
+![image](https://github.com/user-attachments/assets/960211cd-ccb8-4b02-89e0-5f17fbfb6655)
+
 ![image](https://github.com/user-attachments/assets/11524402-fd3f-48b3-a6c2-7d2970bd2e67)
 ![image](https://github.com/user-attachments/assets/e94768d5-5a07-4640-81ce-821b10aa981a)
 ![image](https://github.com/user-attachments/assets/e6d8e8f4-1d66-4759-8201-14f0cfebc7fe)
