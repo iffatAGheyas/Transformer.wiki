@@ -67,3 +67,4 @@
 ![image](https://github.com/user-attachments/assets/c334033e-5b8c-4148-a9a6-bbe0b3173b1a)
 ![image](https://github.com/user-attachments/assets/7fb97ac1-629c-425a-833e-521588f75985)
 ![image](https://github.com/user-attachments/assets/9e0d334e-3c41-4315-ac5f-b1db8682be13)
+[What Are Q, K, and V Matrices?](QKV)
