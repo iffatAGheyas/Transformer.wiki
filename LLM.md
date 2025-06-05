@@ -84,3 +84,5 @@
 
 ![image](https://github.com/user-attachments/assets/33ba8934-91bb-41c5-922b-edc08126c201)
 ![image](https://github.com/user-attachments/assets/0057f7cc-9ca9-4350-9aae-8f2e6b78d4ef)
+[🧠 What Does "Multi-Head" in Multi-Head Attention Mean?](MultiHeadAttention)
+
