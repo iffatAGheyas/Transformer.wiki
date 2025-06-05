@@ -5,3 +5,7 @@
 ![image](https://github.com/user-attachments/assets/136fe488-0497-4b23-8199-169e42228f9d)
 [Why Does the Weight Matrix Have 2 Columns?](WeightMatrix)
 ![image](https://github.com/user-attachments/assets/11524402-fd3f-48b3-a6c2-7d2970bd2e67)
+![image](https://github.com/user-attachments/assets/e94768d5-5a07-4640-81ce-821b10aa981a)
+![image](https://github.com/user-attachments/assets/e6d8e8f4-1d66-4759-8201-14f0cfebc7fe)
+![image](https://github.com/user-attachments/assets/64ed7c9d-0122-4d6c-b357-3b604b2d2d68)
+![image](https://github.com/user-attachments/assets/58523c46-7672-453f-a323-b0a14205fd04)
