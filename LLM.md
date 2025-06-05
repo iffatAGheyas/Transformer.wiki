@@ -76,3 +76,4 @@
 ![image](https://github.com/user-attachments/assets/0620e932-6670-45fa-a9cf-f1e79dbf6285)
 ![image](https://github.com/user-attachments/assets/e7ba0e80-9798-420d-b71f-d3e21ef88eee)
 [🧮 What Do i and j Represent?](ij)
+![image](https://github.com/user-attachments/assets/55dcb976-f312-47b2-b2a1-672e83495097)
