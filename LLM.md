@@ -85,4 +85,9 @@
 ![image](https://github.com/user-attachments/assets/33ba8934-91bb-41c5-922b-edc08126c201)
 ![image](https://github.com/user-attachments/assets/0057f7cc-9ca9-4350-9aae-8f2e6b78d4ef)
 [🧠 What Does "Multi-Head" in Multi-Head Attention Mean?](MultiHeadAttention)
+![image](https://github.com/user-attachments/assets/16400a40-0692-4daa-aa22-e0777c27d1ab)
+![image](https://github.com/user-attachments/assets/d64b7e79-50c1-47cd-a4a6-c5e33eb3c996)
+![image](https://github.com/user-attachments/assets/311e5b1f-1804-4f4f-81fe-c2800f677e2a)
+![image](https://github.com/user-attachments/assets/d596d4dd-6647-4cfc-b1d1-377ddbb0cc28)
+![image](https://github.com/user-attachments/assets/29d32c3c-9898-4357-9b2c-a1b731e6c645)
 
