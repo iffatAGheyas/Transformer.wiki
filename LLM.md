@@ -169,7 +169,7 @@ Here are some of the most influential and widely used transformer-based LLMs. Cl
 - [ALBERT](ALBERT) — A memory-efficient version of BERT with parameter sharing  
 - [ClinicalBERT](ClinicalBERT) — BERT fine-tuned on clinical/biomedical texts  
 
-## 🗣️ Decoder-Only Models (Generation-focused)
+## 🗣️ [Decoder-Only Models] (DecoderOnlyLLM) (Generation-focused)
 
 - [GPT-2](GPT-2) — Generative Pretrained Transformer 2  
 - [GPT-3](GPT-3) — A much larger, more capable version of GPT  
