@@ -4,4 +4,9 @@
 - [RoBERTa](RoBERTa)
 - [DistilBERT](DistilBERT)
 - [ALBERT](ALBERT)
+![image](https://github.com/user-attachments/assets/fb6b26be-d4e9-4959-a473-9cc76634cb42)
+![image](https://github.com/user-attachments/assets/02b1ea45-fc2b-44a2-911d-ca2c17ab3cb1)
+![image](https://github.com/user-attachments/assets/768c7154-0f56-4113-ae23-2647b58cb7e6)
+![image](https://github.com/user-attachments/assets/f9ea665a-6d50-4b2f-92fe-2c9dc8268d01)
+![image](https://github.com/user-attachments/assets/32c502fa-2895-4d46-9ded-b3b41518c028)
 
