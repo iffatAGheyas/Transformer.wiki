@@ -156,3 +156,49 @@
 ![image](https://github.com/user-attachments/assets/80ccede0-cef0-497c-a6cc-4a7933e739a1)
 ![image](https://github.com/user-attachments/assets/4e845420-9bf1-496d-8f41-bee800552a96)
 ![image](https://github.com/user-attachments/assets/13b44d6c-782d-430b-8d71-96646e0b0409)
+
+# 🧠 Popular Large Language Models (LLMs)
+
+Here are some of the most influential and widely used transformer-based LLMs. Click on each model to learn more.
+
+## 🔤 [Encoder-Only Models (Understanding-focused)](Encoder Only LLM)
+
+- [BERT](BERT) — Bidirectional Encoder Representations from Transformers  
+- [RoBERTa](RoBERTa) — A robustly optimized variant of BERT  
+- [DistilBERT](DistilBERT) — A lightweight, distilled version of BERT  
+- [ALBERT](ALBERT) — A memory-efficient version of BERT with parameter sharing  
+- [ClinicalBERT](ClinicalBERT) — BERT fine-tuned on clinical/biomedical texts  
+
+## 🗣️ Decoder-Only Models (Generation-focused)
+
+- [GPT-2](GPT-2) — Generative Pretrained Transformer 2  
+- [GPT-3](GPT-3) — A much larger, more capable version of GPT  
+- [GPT-4](GPT-4) — Multimodal and state-of-the-art LLM by OpenAI  
+- [GPT-Neo](GPT-Neo) — Open-source alternative to GPT-3  
+- [GPT-J](GPT-J) — Another powerful open-source generative model  
+
+## 🔁 Encoder–Decoder Models (Text-to-Text)
+
+- [T5](T5) — Text-to-Text Transfer Transformer  
+- [BART](BART) — Combines BERT's encoder and GPT's decoder  
+- [mBART](mBART) — Multilingual BART  
+- [FLAN-T5](FLAN-T5) — Instruction-tuned version of T5  
+- [UL2](UL2) — A unified framework for diverse pretraining tasks  
+
+## 🌐 Multilingual Models
+
+- [XLM-R](XLM-R) — Cross-lingual RoBERTa  
+- [mT5](mT5) — Multilingual T5  
+- [mBERT](mBERT) — Multilingual BERT  
+
+## 🪶 Lightweight & Efficient Models
+
+- [TinyBERT](TinyBERT) — Compressed BERT for on-device inference  
+- [MobileBERT](MobileBERT) — Mobile-friendly variant of BERT  
+- [MiniLM](MiniLM) — Fast, lightweight model with excellent performance  
+
+## 🧪 Domain-Specific LLMs
+
+- [BioBERT](BioBERT) — BERT pre-trained on biomedical corpora  
+- [SciBERT](SciBERT) — BERT for scientific text  
+- [CodeBERT](CodeBERT) — BERT trained on programming languages  
