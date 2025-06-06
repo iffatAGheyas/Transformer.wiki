@@ -6,3 +6,6 @@
 - [GPT-Neo](GPT-Neo)
 ![image](https://github.com/user-attachments/assets/07d56292-2aac-4b8d-abdf-15e40316bfd6)
 ![image](https://github.com/user-attachments/assets/9e810b4d-182f-4521-8b7c-6286e9eca4b5)
+![image](https://github.com/user-attachments/assets/079f1342-6f1d-46d7-a169-7eb759acc063)
+![image](https://github.com/user-attachments/assets/77ea405f-b15e-49d6-8f0d-474a94e8586a)
+![image](https://github.com/user-attachments/assets/88c47d02-670c-4677-86fc-4d52b5057496)
