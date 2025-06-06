@@ -161,7 +161,7 @@
 
 Here are some of the most influential and widely used transformer-based LLMs. Click on each model to learn more.
 
-## 🔤 [Encoder-Only Models (Understanding-focused)](Encoder Only LLM)
+## 🔤 [Encoder-Only Models](Encoder Only LLM) (Understanding-focused)
 
 - [BERT](BERT) — Bidirectional Encoder Representations from Transformers  
 - [RoBERTa](RoBERTa) — A robustly optimized variant of BERT  
