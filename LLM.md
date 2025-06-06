@@ -177,7 +177,7 @@ Here are some of the most influential and widely used transformer-based LLMs. Cl
 - [GPT-Neo](GPT-Neo) — Open-source alternative to GPT-3  
 - [GPT-J](GPT-J) — Another powerful open-source generative model  
 
-## 🔁 [Encoder–Decoder Models)(EncoderDecoderLLM) (Text-to-Text)
+## 🔁 [Encoder–Decoder Models](EncoderDecoderLLM) (Text-to-Text)
 
 - [T5](T5) — Text-to-Text Transfer Transformer  
 - [BART](BART) — Combines BERT's encoder and GPT's decoder  
